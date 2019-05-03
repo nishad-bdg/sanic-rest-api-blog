@@ -1,3 +1,4 @@
+import utils.session
 from sanic import Sanic
 from sanic.response import html
 from sanic.views import HTTPMethodView
